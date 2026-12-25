@@ -5,4 +5,4 @@ apadana university
 
 ---
 
-Portfolio: [nimabuild.podu.dev](https://nimabuild.podu.dev/) · GitHub: [@nimabuild](https://github.com/nimabuild)
+Portfolio: [nimabuild.podu.dev](https://nimabuild.podu.dev/) · GitHub: [@nima1991zare](https://github.com/nima1991zare)
