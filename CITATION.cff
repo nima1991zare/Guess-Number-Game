@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+title: "Guess-Number-Game"
+type: software
+authors:
+  - family-names: Zare
+    given-names: Nima
+    email: nima1991zare@gmail.com
+    website: "https://nimabuild.podu.dev/"
+repository-code: "https://github.com/nimabuild/Guess-Number-Game"
+url: "https://nimabuild.podu.dev/"
+keywords:
+  - Nima Zare
+  - Full-Stack Developer
